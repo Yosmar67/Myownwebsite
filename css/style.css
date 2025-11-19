@@ -1,0 +1,25 @@
+/* Base page styles */
+html, body {
+	height: 100%;
+}
+body {
+	margin: 0;
+	background-color: #000; /* black background */
+	color: #fff; /* readable white text */
+	font-family: Arial, Helvetica, sans-serif;
+	-webkit-font-smoothing:antialiased;
+	-moz-osx-font-smoothing:grayscale;
+}
+
+/* Example: keep the small tab-dots visible */
+.tab-dot {
+	display: inline-block;
+	width: 12px;
+	height: 12px;
+	background: #444;
+	border-radius: 50%;
+	margin-right: 6px;
+}
+.tab-dot.yellow { background: #ffb400; }
+.tab-dot.green  { background: #2ecc71; }
+

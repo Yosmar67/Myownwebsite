@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yosmar's Educator Coach Mentor CONSULTANT </title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        background: #0d0d0e;
+        color: white;
+        font-family: 'Inter', sans-serif;
+        height: 100vh;
+        overflow-x: hidden;
+    }
+    
+    @keyframes fadeIn {
+        0% { opacity: 0; transform: translateY(20px);}
+        100% { opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes sidleRight {
+        0% { opacity: 0; transform: translateX(-40px);}
+        100% { opacity: 1; transform: translateX(0);}
+    }
+
+    @Keyframes zoomSlow {
+        0% { transform: scale(1); }
+        100% { transform: scale(1.08); }
+    }
+
+    @keyframes typing {
+        from { width: 0; }
+        to { width: 100%; }
+    }
+
+    @keyframes blink {
+        50% { border-color: transparent; }
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 80px;
+        height: 100%;
+        border-right: 1px solid rgba(255,255,255,0.1);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 30px;
+        gap: 30px;
+    }
+
+    .sidebar .logo {
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+    .sidebar a {
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        font-size: 13px;
+        letter-spacing: 2px;
+        opacity: 0.5;
+        text-decoration: none;
+        color: white;
+        transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+        opacity: 1;
+        letter-spacing: 3px;
+    }
+
+    .content {
+        margin-left: 120px;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding: 40px;
+        position: relative;
+    }
+
+    .big-text {
+        font-family: 'Anton', sans-serif;
+        font-size: 140px;
+        line-height: 0.85;
+        color: #ff3c20;
+        z-index: 10;
+    }
+
+    .right-image {
+        position: absolute;
+        right: 0;
+        top: 0;
+        height: 100%;
+        width: 50%;
+        background-image: url('https://images.unsplash.com/photo-1599058917212-d750089bc07e?q=80');
+        background-size: cover;
+        background-position: center;
+        opacity: 0.25;
+    }
+
+    .scroll-hint {
+        position: absolute;
+        bottom: 20px;
+        left: 130px;
+        font-size: 14px;
+        opacity: 0.6;
+        letter-spacing: 1px;
+    }
+
+    .section {
+        display: none;
+        width: 100%;
+        height: 100%;
+        animation: fadeIn 0.6s ease-in-out;
+    }
+
+    .section.active {
+        display: flex;
+        align-items: center;
+    }
+
+    .section-content {
+        max-width: 900px;
+        z-index: 10;
+    }
+
+    .section h1 {
+        font-family: 'Anton', sans-serif;
+        font-size: 80px;
+        margin-bottom: 30px;
+        color: #ff3c20;
+    }
+
+    .section p {
+        font-size: 16px;
+        line-height: 1.8;
+        opacity: 0.9;
+        margin-bottom: 20px;
+    }
+
+    .sidebar a.active {
+        opacity: 1;
+        letter-spacing: 3px;
+    }
+
+    .gallery {
+        display: flex;
+        gap: 16px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+    }
+
+    .gallery img {
+        width: calc(33.333% - 10.666px);
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid rgba(255,255,255,0.06);
+        box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    }
+
+    @media (max-width: 900px) {
+        .gallery img {
+            width: calc(50% - 8px);
+        }
+    }
+
+    @media (max-width: 520px) {
+        .gallery img {
+            width: 100%;
+            height: 160px;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="logo">W</div>
+    <a href="#" class="nav-link active" data-section="home">HOME</a>
+    <a href="#" class="nav-link" data-section="work">WORK</a>
+    <a href="#" class="nav-link" data-section="about">ABOUT</a>
+    <a href="#" class="nav-link" data-section="contact">CONTACT</a>
+</div>
+
+<section id="home" class="section active">
+    <div class="content">
+        <div class="big-text">
+            EDUCATOR<br>
+            COACH<br>
+            MENTOR<br>
+            CONSULTANT
+        </div>
+
+        <div class="right-image"></div>
+            <img src="img/67781e482cc6fc134da76222_Spider-Monkey-Feature-and-Open-Graph-p-1080.jpg" alt="Yosmar Perez" style="position:absolute; right:50px; top:50px; width:200px; height:200px; border-radius:50%; border:4px solid #ff3c20; box-shadow:0 4px 12px rgba(0,0,0,0.3);">
+        <div class="scroll-hint">↓</div>
+        <div class="center-image"> 
+            <img src="img/Barbend.com-A-person-working-out-with-a-barbell (1).jpg" alt="work image" style="width: auto rgba(0,0,0,0.3);">
+        </div>
+    </div>
+</section>
+
+<section id="work" class="section">
+    <div class="content">
+        <div class="section-content">
+            <h1>WORK</h1>
+            <img src="img/download.jpg"Contact Image" style="width:100%; max-width:400px; border-radius:8px; margin-bottom:20px;">
+            <p>I've worked on this website for several days now and I finally finsished it.
+                I realy liked the template I found online and decided to use it for my project.
+               I also go to the gym sometimes.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="content">
+        <div class="section-content">
+            <h1>ABOUT</h1>
+            <img src="img/601441dd6dfbe10018e00c25.webp"Contact Image" style="width:100%; max-width:400px; border-radius:8px; margin-bottom:20px;">
+            <p>This is a website created by Yosmar Perez using a template found on the internet. 
+                I am curently a student creating this webiste as a project for school.
+            </p>
+            <p>
+                
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <div class="content">
+        <div class="section-content">
+            <h1>CONTACT</h1>
+            <img src="img/images.jpg"Contact Image" style="width:100%; max-width:400px; border-radius:8px; margin-bottom:20px;">
+            <p>
+                Hey let's Get in touch! Here is my email, phone, social media links, 
+                or a type of contact form. 
+            </p>
+            <p>
+                <strong>Email:</strong> 128yperezreyes@frhsd.com<br>
+                <strong>Phone:</strong> (908) 692-5798<br>
+            </p>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Navigation logic
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('.section');
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+
+            // Get the section to show
+            const targetSection = link.getAttribute('data-section');
+
+            // Hide all sections
+            sections.forEach(section => section.classList.remove('active'));
+
+            // Remove active class from all links
+            navLinks.forEach(nav => nav.classList.remove('active'));
+
+            // Show the target section
+            document.getElementById(targetSection).classList.add('active');
+
+            // Add active class to clicked link
+            link.classList.add('active');
+        });
+    });
+</script>
+
+</body>
+</html>
